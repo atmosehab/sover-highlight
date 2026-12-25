@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "soverhighlight",
+  "version": "1.0.0",
+  "name": "Sover Highlight",
+  "description": "Colored outlines for chosen players (only when visible).",
+  "icon": "assets/soverhighlight/icon.png",
+  "environment": "client",
+  "entrypoints": { "modmenu": ["com.sover.highlight.ModMenuHook"] },
+  "mixins": ["soverhighlight.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21" },
+  "recommends": { "modmenu": "*" }
+}

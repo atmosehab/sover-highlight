@@ -1,0 +1,11 @@
+plugins { id 'fabric-loom' version '1.14-SNAPSHOT' }
+version = '1.0.0'
+group = 'com.sover'
+repositories { maven { url = 'https://maven.terraformersmc.com/releases/' } }
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.11'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.18.2'
+    modCompileOnly('com.terraformersmc:modmenu:17.0.0') { transitive = false }
+}
+java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
